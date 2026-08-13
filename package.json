@@ -1,0 +1,7 @@
+{
+  "name": "struct-monorepo-workspaces",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ]
+}
